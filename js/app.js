@@ -37,6 +37,13 @@ const PRODUCTS = [
     specs: ['Programmer, layout, patch, cues and effects', 'Command line with Art-Net output', 'Licence key lives in your B-Box account']
   },
   {
+    id: 'bbox-light', checkoutUrl: 'https://buy.polar.sh/polar_cl_tQPJUMp8Tr7kFDOIara92LwSB8c3NYmIWmUZd0ndkpW',
+    kind: 'software', art: 'light', tag: 'Software', name: 'B-Box Light',
+    price: 99, unit: 'per licence, inc VAT',
+    blurb: 'A lighting control app for your computer. Build scenes and chases step by step, add effects, play them live, and send the result over Art-Net or sACN.',
+    specs: ['Windows', 'Scenes, steps and an effect toolbox, with live pages and a 2D view', 'One licence key activates on up to 3 computers', 'Checked each time it starts, and works offline for 7 days']
+  },
+  {
     id: 'bbox-pixel-mapper', checkoutUrl: 'https://buy.polar.sh/polar_cl_GtzM16xAPNSZs3YHGIXWHVc6IeCBZYKwH853w2qoi5F',
     kind: 'software', art: 'pixel', tag: 'Software', name: 'B-Box Pixel Mapper',
     price: 150, unit: 'per licence, inc VAT',
@@ -216,6 +223,7 @@ const artSvg = {
   dmx: `<img src="assets/b-box-screen.png" alt="B-Box controller screen showing a wired DMX universe and a CRMX universe side by side" loading="lazy">`,
   crmx: `<img src="assets/b-box-screen.png" alt="B-Box controller screen showing a wired DMX universe and a CRMX universe side by side" loading="lazy">`,
   app: `<img src="assets/desk-programmer.jpg" alt="B-Box Lighting Desk, Desk page: a programmer grid of fixtures, intensity and colour controls, and a record cue panel" loading="lazy">`,
+  light: `<img src="assets/light-editor.jpg" alt="B-Box Light, Editor page: fixtures, colour channels, a scene's steps and an effect toolbox" loading="lazy">`,
   pixel: `<img src="assets/pixel-mapper.png" alt="B-Box Pixel Mapper app icon: a rainbow-coloured cube of LED pixels" loading="lazy">`,
   android: `<div class="shots"><img src="assets/android-live.webp" alt="B-Box Android app, Live screen showing the output of channels 1 to 512, a grand master and cue buttons" loading="lazy"><img src="assets/android-channels.webp" alt="B-Box Android app, Channels screen with a grid of channels and a command line reading 1 thru 12 at 80" loading="lazy"><img src="assets/android-effects.webp" alt="B-Box Android app, Effects screen with LED tape types and effects such as Chase, Rainbow and Candle" loading="lazy"></div>`,
   calc: `<div class="shots"><img src="assets/calc-main.webp" alt="DMX address calculator on a phone: start address, saved fixtures and the rig" loading="lazy"><img src="assets/calc-patch.webp" alt="DMX address calculator on a phone: the patch list and the saved list" loading="lazy"></div>`
@@ -409,7 +417,7 @@ const Auth = (function () {
     }
     return btoa(unescape(encodeURIComponent(email + pass)));
   }
-  const LICENSED = ['bbox-desk-app', 'bbox-pixel-mapper', 'bbox-android'];
+  const LICENSED = ['bbox-desk-app', 'bbox-light', 'bbox-pixel-mapper', 'bbox-android'];
   const users = () => store.get('users', {});
   const demoCurrent = () => { const e = store.get('session', null); return e && users()[e] ? { email: e, ...users()[e] } : null; };
   const current = () => backend ? fbUser : demoCurrent();
