@@ -450,3 +450,13 @@ input[type=number] { font-variant-numeric: tabular-nums; }
   html { scroll-behavior: auto; }
   * { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+/* firmware page */
+.fw { padding: 28px; }
+.fw h3 { margin: 0 0 6px; }
+.fw-facts { margin: 16px 0 20px; display: grid; gap: 8px; }
+.fw-facts div { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.fw-facts dt { min-width: 70px; color: var(--muted, #9aa0a6); }
+.fw-facts dd { margin: 0; }
+.fw-hash { font-family: ui-monospace, Consolas, monospace; font-size: .85em; word-break: break-all; }
+.fw-note { margin-top: 14px; font-size: .9em; }

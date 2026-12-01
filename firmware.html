@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Firmware | B-Box</title>
+  <meta name="description" content="The latest B-Box firmware, with release notes and a USB download.">
+  <meta name="theme-color" content="#0b0c0e">
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="64x64">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <div class="wrap header-in">
+      <a class="logo" href="index.html" aria-label="B-Box lighting control, home"><img src="assets/logo.png" alt="B-Box lighting control" width="129" height="46"></a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="index.html">Welcome</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="account.html">Account</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="cartOpen" aria-label="Open basket">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 4h2l2.2 11h10.6L20 7H6.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="19.5" r="1.4" fill="currentColor"/><circle cx="17" cy="19.5" r="1.4" fill="currentColor"/></svg>
+          <span class="cart-count" id="cartCount" hidden>0</span>
+        </button>
+        <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section first" id="firmware" aria-labelledby="fwTitle">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Firmware</span>
+            <h2 id="fwTitle">Latest B-Box firmware</h2>
+            <p class="sub">Boulder Box units and the B-Box Link apps check this website for new firmware themselves, so most people never need to download anything by hand.</p>
+          </div>
+        </div>
+
+        <div class="android fw" id="fwBox">
+          <p id="fwStatus" class="muted">Checking for the latest firmware&hellip;</p>
+
+          <div id="fwDetails" hidden>
+            <h3 id="fwVersion"></h3>
+            <p id="fwNotes"></p>
+            <dl class="fw-facts">
+              <div id="fwSizeRow" hidden><dt>Size</dt><dd id="fwSize"></dd></div>
+              <div id="fwHashRow" hidden><dt>SHA-256</dt><dd id="fwHash" class="fw-hash"></dd></div>
+            </dl>
+            <div class="cta-row">
+              <a class="btn primary" id="fwUsb" href="#" hidden>Download for USB</a>
+              <a class="btn ghost" href="products.html">B-Box Link apps</a>
+            </div>
+            <p class="muted fw-note">The USB download is the full image, for installing by hand. Boxes and apps that are online update on their own.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div>
+        <a class="logo" href="index.html" aria-label="B-Box lighting control, home"><img src="assets/logo.png" alt="B-Box lighting control" width="129" height="46"></a>
+        <p class="muted">Wired and wireless DMX and CRMX light controllers for film and TV.</p>
+      </div>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="products.html">Products</a>
+        <a href="calculator.html">DMX calculator</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="account.html">Account</a>
+      </nav>
+    </div>
+    <div class="wrap foot-base">
+      <span>&copy; <span id="year">2026</span> B-Box. All rights reserved.</span>
+      <span>CRMX is a trademark of LumenRadio AB. All prices include VAT.</span>
+    </div>
+  </footer>
+
+  <!-- ============ BASKET DRAWER ============ -->
+  <div class="backdrop" id="backdrop" hidden></div>
+  <aside class="drawer" id="cart" aria-hidden="true" aria-label="Basket" tabindex="-1">
+    <div class="drawer-head">
+      <h2>Your basket</h2>
+      <button class="icon-btn" id="cartClose" aria-label="Close basket">&times;</button>
+    </div>
+    <ul class="cart-list" id="cartList"></ul>
+    <div class="cart-empty" id="cartEmpty">
+      <p>Your basket is empty.</p>
+      <a class="btn ghost sm" href="products.html" id="cartShop">Browse products</a>
+    </div>
+    <div class="cart-foot" id="cartFoot">
+      <dl class="totals">
+        <div><dt>VAT included (20%)</dt><dd id="tVat">£0.00</dd></div>
+        <div class="grand"><dt>Total (inc VAT)</dt><dd id="tTot">£0.00</dd></div>
+      </dl>
+      <p class="ship-note" id="shipNote" hidden>UK delivery for hardware is calculated at checkout.</p>
+      <button class="btn primary block" id="checkout" type="button">Checkout</button>
+      <p class="demo-note">Demo checkout &mdash; no payment is taken until a payment provider is connected.</p>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/firebase-config.js"></script>
+  <script type="module" src="js/fb.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/firmware.js" defer></script>
+</body>
+</html>
