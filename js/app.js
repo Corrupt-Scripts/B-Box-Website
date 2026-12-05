@@ -473,7 +473,7 @@ const Auth = (function () {
       ? (CONFIG.portalUrl ? 'Purchases, licence keys and downloads are handled by our payment partner, Polar.' : 'Orders and licences below are demo data until a payment provider is connected.')
       : 'Demo mode: accounts are stored on this device only until the site is connected to a live back end.';
     if (!u) return;
-    $$('#authIn .dash-block').forEach(b => { b.hidden = !!CONFIG.portalUrl; });
+    $$('#authIn .dash-block:not(.keep)').forEach(b => { b.hidden = !!CONFIG.portalUrl; });
     $('#dashName').textContent = `Welcome back, ${u.name.split(' ')[0]}`;
     $('#dashEmail').textContent = u.email;
     const orders = ordersFor(u.email);

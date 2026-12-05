@@ -48,6 +48,7 @@
           <ul class="ticks">
             <li>Desk app licences and keys</li>
             <li>Order history</li>
+            <li>Firmware updates</li>
             <li>Faster checkout</li>
           </ul>
           <p id="portalLink" hidden><a class="btn ghost" href="#" target="_blank" rel="noopener">Find my licence keys and downloads</a></p>
@@ -102,6 +103,23 @@
                 <p class="muted" id="dashEmail"></p>
               </div>
               <button class="btn ghost sm" id="signOut" type="button">Sign out</button>
+            </div>
+            <div class="dash-block keep" id="fwBox">
+              <h4>Firmware updates</h4>
+              <p id="fwStatus" class="muted">Checking for the latest firmware&hellip;</p>
+              <div id="fwDetails" hidden>
+                <p><strong id="fwVersion"></strong></p>
+                <p id="fwNotes"></p>
+                <dl class="fw-facts">
+                  <div id="fwSizeRow" hidden><dt>Size</dt><dd id="fwSize"></dd></div>
+                  <div id="fwHashRow" hidden><dt>SHA-256</dt><dd id="fwHash" class="fw-hash"></dd></div>
+                </dl>
+                <div class="cta-row">
+                  <a class="btn primary sm" id="fwUsb" href="#" hidden>Download for USB</a>
+                  <a class="btn ghost sm" href="firmware.html">Firmware page</a>
+                </div>
+                <p class="muted fw-note">Boxes and apps that are online update on their own. The USB download is the full image, for installing by hand.</p>
+              </div>
             </div>
             <div class="dash-block">
               <h4>Desk app licences</h4>
@@ -166,5 +184,6 @@
   <script src="js/firebase-config.js"></script>
   <script type="module" src="js/fb.js"></script>
   <script src="js/app.js"></script>
+  <script src="js/firmware.js" defer></script>
 </body>
 </html>
