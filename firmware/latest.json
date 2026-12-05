@@ -1,8 +1,8 @@
 {
- "version": "3.40.4",
- "url": "https://b-boxuk.co.uk/firmware/OTA-boulderbox-stage3.40.4.bin",
- "size": 1890624,
- "sha256": "aa082fc55fa9a5cd6164cb8f0a0bd4e9393fc0a138e9b5eb9eb5aedf12d7ab12",
- "notes": "Online update checks work (TLS memory fix); Wi-Fi join and Ethernet fixes",
- "usb": "https://b-boxuk.co.uk/firmware/USB-boulderbox-stage3.40.4-factory.bin"
+ "version": "3.41",
+ "url": "https://b-boxuk.co.uk/firmware/OTA-boulderbox-stage3.41.bin",
+ "size": 1900848,
+ "sha256": "789c39a6b904f31aa94c51a8d3871f0202ba675d47140602862c5c2bf6a42057",
+ "notes": "Colour themes: Purple, Blue, Red, Green, Amber, Light (Settings > Colour theme)",
+ "usb": "https://b-boxuk.co.uk/firmware/USB-boulderbox-stage3.41-factory.bin"
 }
