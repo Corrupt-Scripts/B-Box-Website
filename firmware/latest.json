@@ -1,8 +1,8 @@
 {
- "version": "3.40.2",
- "url": "https://b-boxuk.co.uk/firmware/OTA-boulderbox-stage3.40.2.bin",
- "size": 1889648,
- "sha256": "80383b80a780443108d582632df2ea0237afe0594e8821880515a5c60c300d91",
- "notes": "Ethernet port on/off and joining Wi-Fi from the box; long passwords scroll",
- "usb": "https://b-boxuk.co.uk/firmware/USB-boulderbox-stage3.40.2-factory.bin"
+ "version": "3.40.3",
+ "url": "https://b-boxuk.co.uk/firmware/OTA-boulderbox-stage3.40.3.bin",
+ "size": 1889904,
+ "sha256": "21675259092b76702f9cbf0bc81cbdea609f0a34c321ab882173a9b2529ef939",
+ "notes": "Joining Wi-Fi from the box is reliable; Ethernet port on/off; long passwords scroll",
+ "usb": "https://b-boxuk.co.uk/firmware/USB-boulderbox-stage3.40.3-factory.bin"
 }
