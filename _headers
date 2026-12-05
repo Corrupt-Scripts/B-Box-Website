@@ -2,5 +2,5 @@
   Access-Control-Allow-Origin: *
 
 /firmware/latest.json
-  Cache-Control: no-cache
+  Cache-Control: no-cache, no-transform
   Content-Type: application/json
